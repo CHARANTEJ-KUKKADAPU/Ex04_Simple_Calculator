@@ -541,7 +541,13 @@ body {
 ```
 
 ## OUTPUT
-The Simple Calculator renders a centered, minimalistic card with an expression history line, tabular numeric display, responsive 4-column keypad, full keyboard input support, and a footer displaying `KUKKADAPU CHARAN TEJ | 212224040167`.
+
+<img width="1600" height="964" alt="image" src="https://github.com/user-attachments/assets/6dcdc282-cd40-4331-a6b4-2924a06b8981" />
+
+
+
+
+
 
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
